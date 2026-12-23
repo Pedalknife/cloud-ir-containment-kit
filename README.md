@@ -18,8 +18,3 @@ python3 contain.py azure --upn jdoe@contoso.com
 # Execute live (requires active AWS CLI / MgGraph session)
 python3 contain.py --execute aws --user jdoe --key-id AKIAIOSFODNN7EXAMPLE
 
-
-``````
-```
-
-end
